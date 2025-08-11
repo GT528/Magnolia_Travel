@@ -3,8 +3,8 @@
     "LoginUrl": "https://demoauthor.magnolia-cms.com/travel/"
   },
   "Login": {
-    "ValidUsername": "superuser",
-    "ValidPassword": "superuser",
+    "ValidUsername": "",
+    "ValidPassword": "",
     "InvalidUsername": "user",
     "InvalidPassword": "pass"
   },
