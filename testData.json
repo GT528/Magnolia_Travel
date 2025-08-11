@@ -1,0 +1,39 @@
+{
+  "Url": {
+    "LoginUrl": "https://demoauthor.magnolia-cms.com/travel/"
+  },
+  "Login": {
+    "ValidUsername": "superuser",
+    "ValidPassword": "superuser",
+    "InvalidUsername": "user",
+    "InvalidPassword": "pass"
+  },
+  "Search": {
+    "SearchWord": "Europe",
+    "ExpectedHits": 3
+  },
+  "TourCheck": {
+    "ExpectedStartCity": "Zurich, Switzerland",
+    "ExpectedDuration": "7 days",
+    "ExpectedTourOperator": "Magnolia Travels"
+  },
+  "Booking": {
+    "AdultNumber": 2,
+    "YouthNumber": 1,
+    "UpgradePickup": true,
+    "UpgradeCo2": false,
+    "UpgradeSupport": true,
+    "Meal": "yes",
+    "Vegetarian": true,
+    "Notes": "No meat meals",
+    "Title": "Mr",
+    "FirstName": "Teodor",
+    "LastName": "Gerovac",
+    "Email": "teodor@mail.com",
+    "Phone": "1234567890",
+    "Country": "Serbia",
+    "City": "Belgrade",
+    "PostalCode": "11000",
+    "Province": "Central"
+  }
+}

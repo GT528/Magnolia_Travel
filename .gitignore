@@ -1,0 +1,27 @@
+﻿# Build output
+bin/
+obj/
+TestResults/
+
+# Logs
+**/logs/
+**/*.png
+*.coverage
+coverage/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Selenium driver caches (optional)
+selenium-snapshot*
+
+# If you keep runsettings in repo, remove the next line
+#*.runsettings
